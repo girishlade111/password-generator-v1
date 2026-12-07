@@ -1,4 +1,4 @@
-import { WORDLIST } from './wordlist'
+import { WORDLIST } from './wordlist.ts'
 
 export type GeneratorMode = 'password' | 'passphrase' | 'pin'
 export type SeparatorType = '-' | '_' | '.' | ' ' | ''

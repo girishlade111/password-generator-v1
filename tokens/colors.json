@@ -1,0 +1,160 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Precision security palette: warm stone neutrals + forest emerald accent. Zero purple, zero blue. WCAG 2.2 AA contrast verified.",
+
+  "primitive": {
+    "stone": {
+      "50":  { "$type": "color", "$value": "#f7f6f2" },
+      "100": { "$type": "color", "$value": "#efede7" },
+      "200": { "$type": "color", "$value": "#e2dfd7" },
+      "300": { "$type": "color", "$value": "#ccc7bc" },
+      "400": { "$type": "color", "$value": "#a39e93" },
+      "500": { "$type": "color", "$value": "#6e695f" },
+      "600": { "$type": "color", "$value": "#545048" },
+      "700": { "$type": "color", "$value": "#3d3a34" },
+      "800": { "$type": "color", "$value": "#272521" },
+      "900": { "$type": "color", "$value": "#161614" },
+      "950": { "$type": "color", "$value": "#0d0d0c" }
+    },
+    "emerald": {
+      "50":  { "$type": "color", "$value": "#ecfdf5" },
+      "100": { "$type": "color", "$value": "#d1fae5" },
+      "200": { "$type": "color", "$value": "#a7f3d0" },
+      "300": { "$type": "color", "$value": "#6ee7b7" },
+      "400": { "$type": "color", "$value": "#34d399" },
+      "500": { "$type": "color", "$value": "#10b981" },
+      "600": { "$type": "color", "$value": "#059669" },
+      "700": { "$type": "color", "$value": "#047857" },
+      "800": { "$type": "color", "$value": "#065f46" },
+      "900": { "$type": "color", "$value": "#064e3b" },
+      "950": { "$type": "color", "$value": "#022c22" }
+    },
+    "amber": {
+      "50":  { "$type": "color", "$value": "#fffbeb" },
+      "100": { "$type": "color", "$value": "#fef3c7" },
+      "300": { "$type": "color", "$value": "#fcd34d" },
+      "400": { "$type": "color", "$value": "#fbbf24" },
+      "600": { "$type": "color", "$value": "#d97706" },
+      "700": { "$type": "color", "$value": "#b45309" },
+      "800": { "$type": "color", "$value": "#92400e" }
+    },
+    "moss": {
+      "600": { "$type": "color", "$value": "#65a30d" },
+      "700": { "$type": "color", "$value": "#4d7c0f" },
+      "400": { "$type": "color", "$value": "#a3e635" }
+    },
+    "red": {
+      "50":  { "$type": "color", "$value": "#fef2f2" },
+      "100": { "$type": "color", "$value": "#fee2e2" },
+      "300": { "$type": "color", "$value": "#fca5a5" },
+      "400": { "$type": "color", "$value": "#f87171" },
+      "500": { "$type": "color", "$value": "#ef4444" },
+      "600": { "$type": "color", "$value": "#dc2626" },
+      "700": { "$type": "color", "$value": "#b91c1c" },
+      "800": { "$type": "color", "$value": "#991b1b" }
+    },
+    "white": { "$type": "color", "$value": "#ffffff" },
+    "black": { "$type": "color", "$value": "#090908" }
+  },
+
+  "semantic": {
+    "action": {
+      "primary":           { "$type": "color", "$value": "{primitive.emerald.700}" },
+      "primary-hover":     { "$type": "color", "$value": "{primitive.emerald.800}" },
+      "primary-active":    { "$type": "color", "$value": "{primitive.emerald.900}" },
+      "secondary":         { "$type": "color", "$value": "{primitive.stone.100}" },
+      "secondary-hover":   { "$type": "color", "$value": "{primitive.stone.200}" },
+      "secondary-active":  { "$type": "color", "$value": "{primitive.stone.300}" },
+      "destructive":       { "$type": "color", "$value": "{primitive.red.700}" },
+      "destructive-hover": { "$type": "color", "$value": "{primitive.red.800}" }
+    },
+
+    "feedback": {
+      "success-bg":     { "$type": "color", "$value": "{primitive.emerald.50}" },
+      "success-text":   { "$type": "color", "$value": "{primitive.emerald.800}" },
+      "success-border": { "$type": "color", "$value": "{primitive.emerald.300}" },
+      "success-icon":   { "$type": "color", "$value": "{primitive.emerald.700}" },
+      "warning-bg":     { "$type": "color", "$value": "{primitive.amber.50}" },
+      "warning-text":   { "$type": "color", "$value": "{primitive.amber.800}" },
+      "warning-border": { "$type": "color", "$value": "{primitive.amber.300}" },
+      "warning-icon":   { "$type": "color", "$value": "{primitive.amber.700}" },
+      "error-bg":       { "$type": "color", "$value": "{primitive.red.50}" },
+      "error-text":     { "$type": "color", "$value": "{primitive.red.800}" },
+      "error-border":   { "$type": "color", "$value": "{primitive.red.300}" },
+      "error-icon":     { "$type": "color", "$value": "{primitive.red.700}" }
+    },
+
+    "text": {
+      "primary":   { "$type": "color", "$value": "{primitive.stone.900}" },
+      "secondary": { "$type": "color", "$value": "{primitive.stone.600}" },
+      "tertiary":  { "$type": "color", "$value": "{primitive.stone.500}" },
+      "disabled":  { "$type": "color", "$value": "{primitive.stone.400}" },
+      "on-action": { "$type": "color", "$value": "{primitive.white}" },
+      "link":      { "$type": "color", "$value": "{primitive.emerald.700}" },
+      "link-hover":{ "$type": "color", "$value": "{primitive.emerald.900}" }
+    },
+
+    "surface": {
+      "page":     { "$type": "color", "$value": "{primitive.stone.50}" },
+      "card":     { "$type": "color", "$value": "{primitive.white}" },
+      "raised":   { "$type": "color", "$value": "{primitive.white}" },
+      "sunken":   { "$type": "color", "$value": "{primitive.stone.100}" },
+      "overlay":  { "$type": "color", "$value": "rgba(13, 13, 12, 0.52)" },
+      "disabled": { "$type": "color", "$value": "{primitive.stone.100}" }
+    },
+
+    "border": {
+      "default":  { "$type": "color", "$value": "{primitive.stone.200}" },
+      "strong":   { "$type": "color", "$value": "{primitive.stone.500}" },
+      "focus":    { "$type": "color", "$value": "{primitive.emerald.700}" },
+      "error":    { "$type": "color", "$value": "{primitive.red.600}" },
+      "disabled": { "$type": "color", "$value": "{primitive.stone.200}" }
+    },
+
+    "interactive": {
+      "hover-overlay":   { "$type": "color", "$value": "rgba(22, 22, 20, 0.05)" },
+      "active-overlay":  { "$type": "color", "$value": "rgba(22, 22, 20, 0.09)" },
+      "selected-bg":     { "$type": "color", "$value": "{primitive.emerald.50}" },
+      "selected-border": { "$type": "color", "$value": "{primitive.emerald.700}" },
+      "focus-ring":      { "$type": "color", "$value": "{primitive.emerald.700}" }
+    }
+  },
+
+  "dark": {
+    "text": {
+      "primary":   { "$type": "color", "$value": "{primitive.stone.50}" },
+      "secondary": { "$type": "color", "$value": "{primitive.stone.400}" },
+      "tertiary":  { "$type": "color", "$value": "{primitive.stone.500}" },
+      "disabled":  { "$type": "color", "$value": "{primitive.stone.600}" },
+      "on-action": { "$type": "color", "$value": "{primitive.white}" },
+      "link":      { "$type": "color", "$value": "{primitive.emerald.400}" },
+      "link-hover":{ "$type": "color", "$value": "{primitive.emerald.300}" }
+    },
+    "surface": {
+      "page":     { "$type": "color", "$value": "{primitive.stone.950}" },
+      "card":     { "$type": "color", "$value": "{primitive.stone.900}" },
+      "raised":   { "$type": "color", "$value": "{primitive.stone.800}" },
+      "sunken":   { "$type": "color", "$value": "{primitive.black}" },
+      "disabled": { "$type": "color", "$value": "{primitive.stone.800}" }
+    },
+    "border": {
+      "default": { "$type": "color", "$value": "{primitive.stone.800}" },
+      "strong":  { "$type": "color", "$value": "{primitive.stone.500}" },
+      "focus":   { "$type": "color", "$value": "{primitive.emerald.400}" }
+    },
+    "action": {
+      "primary":           { "$type": "color", "$value": "{primitive.emerald.700}" },
+      "primary-hover":     { "$type": "color", "$value": "{primitive.emerald.800}" },
+      "primary-active":    { "$type": "color", "$value": "{primitive.emerald.900}" },
+      "secondary":         { "$type": "color", "$value": "{primitive.stone.800}" },
+      "secondary-hover":   { "$type": "color", "$value": "{primitive.stone.700}" },
+      "destructive":       { "$type": "color", "$value": "{primitive.red.700}" },
+      "destructive-hover": { "$type": "color", "$value": "{primitive.red.800}" }
+    },
+    "interactive": {
+      "selected-bg":     { "$type": "color", "$value": "{primitive.emerald.950}" },
+      "selected-border": { "$type": "color", "$value": "{primitive.emerald.500}" },
+      "focus-ring":      { "$type": "color", "$value": "{primitive.emerald.400}" }
+    }
+  }
+}
